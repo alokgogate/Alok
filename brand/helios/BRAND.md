@@ -1,27 +1,22 @@
 # Helios identity
 
-Helios is a 21st-century agentic CMS with a rules engine. The mark is a solar core inside concentric decision orbits: sun (Helios), content gravity, and an agent that reasons in rules.
+Helios is a 21st-century agentic CMS with a rules engine. Round two explores **enterprise-futuristic** directions: cold steel, cyan signals, geometric type. No gold, no serifs, no solar illustration.
 
-## Palette
+## Palette (v2)
 
 | Role | Hex | Use |
 | --- | --- | --- |
-| Ink | `#1A1A1A` | Wordmark on light |
-| Night | `#0B0E14` | Dark canvases |
-| Ivory | `#F4F1EA` | Wordmark on dark |
-| Helios gold | `#C9A227` | Mark, rules, emphasis |
-| Dark gold | `#D4AF37` | Gold on night |
+| Night | `#0A0C10` | Dark product canvases |
+| Indigo | `#0D1224` | Wordmark fields |
+| Steel | `#3D5A80` | Structural mark |
+| Signal | `#00C2FF` / `#7EE7FF` | Agent / rules accent |
+| Paper | `#F5F7FA` | Light enterprise |
 
-## System
+## Concept set (`v2/`)
 
-- **Mark** (`helios-mark.svg`): hex core + orbits + eight rays. Use as favicon, app icon, and avatar.
-- **Lockup** (`helios-lockup.svg`): mark + HELIOS + AGENTIC CMS. Primary for product chrome, docs, and decks.
-- **Dark lockup** (`helios-lockup-dark.svg`): same geometry on night, tagline RULES · CONTENT · AGENTS.
-
-Concept renders (PNG) explore adjacent directions: app-icon H-in-sun, architectural monogram, and serif dark wordmark with a solar O.
-
-## Voice of the mark
-
-Classy: hairline gold, generous tracking, no cartoon sun.
-Professional: limited palette, geometric construction.
-Agentic: nodes on the orbit, hex as a decision core rather than a literal face.
+1. `helios-v2-wireframe-kernel.png` — isometric wireframe kernel + HELIOS
+2. `helios-v2-beam-h.png` — light wordmark, H crossbar as a rule-beam
+3. `helios-v2-eclipse-core.png` — segmented eclipse / orchestration icon
+4. `helios-v2-stroke-h.png` — continuous-stroke H + ENTERPRISE CMS
+5. `helios-v2-modular-type.png` — modular lettering on a rules pipeline
+6. `helios-v2-hex-prism.png` — flat hexagonal prism, print-safe mark
