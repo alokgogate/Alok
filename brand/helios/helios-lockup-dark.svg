@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" role="img" aria-label="Helios  Agentic CMS">
+  <title>Helios  Agentic CMS</title>
+  <rect width="720" height="220" fill="#0B0E14"/>
+  <g transform="translate(36,46) scale(1.0)">
+    <g fill="none" stroke="#D4AF37" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke-width="1.6">
+        <path d="M64 10 v10"/>
+        <path d="M64 108 v10"/>
+        <path d="M10 64 h10"/>
+        <path d="M108 64 h10"/>
+        <path d="M25.4 25.4 l7.1 7.1"/>
+        <path d="M95.5 95.5 l7.1 7.1"/>
+        <path d="M95.5 25.4 l-7.1 7.1"/>
+        <path d="M25.4 102.6 l7.1 -7.1"/>
+      </g>
+      <circle cx="64" cy="64" r="42" stroke-width="1.4" stroke-dasharray="18 7"/>
+      <circle cx="64" cy="64" r="32" stroke-width="1.1"/>
+      <circle cx="64" cy="64" r="22" stroke-width="1.1" stroke-dasharray="6 5"/>
+      <polygon stroke-width="1.6" points="64,48 77.86,56 77.86,72 64,80 50.14,72 50.14,56"/>
+      <circle cx="64" cy="64" r="4.2" fill="#D4AF37" stroke="none"/>
+      <g fill="#D4AF37" stroke="none">
+        <circle cx="64" cy="32" r="2.1"/>
+        <circle cx="64" cy="96" r="2.1"/>
+        <circle cx="32" cy="64" r="2.1"/>
+        <circle cx="96" cy="64" r="2.1"/>
+      </g>
+    </g>
+  </g>
+  <text x="196" y="118" fill="#F4F1EA" font-family="Didot, 'Bodoni 72', 'Playfair Display', 'Times New Roman', serif" font-size="72" font-weight="500" letter-spacing="10">HELIOS</text>
+  <line x1="196" y1="138" x2="668" y2="138" stroke="#D4AF37" stroke-width="1"/>
+  <text x="196" y="168" fill="#D4AF37" font-family="'Avenir Next', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="500" letter-spacing="7.2">RULES · CONTENT · AGENTS</text>
+</svg>
